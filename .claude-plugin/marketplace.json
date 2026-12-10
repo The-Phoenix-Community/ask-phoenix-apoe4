@@ -1,0 +1,21 @@
+{
+  "name": "phoenix-apoe4",
+  "owner": {
+    "name": "The Phoenix Community",
+    "email": "kevin@apoe4.com"
+  },
+  "metadata": {
+    "description": "Phoenix plugins for APOE4 carriers: APOE4-specific lab targets, graded evidence, community data and Alzheimer's prevention trials."
+  },
+  "plugins": [
+    {
+      "name": "ask-phoenix-apoe4",
+      "source": "./plugins/ask-phoenix-apoe4",
+      "description": "Connects Claude to Ask Phoenix APOE4 and adds the APOE4 answer-style skill: APOE4-specific biomarker targets, evidence graded A to D, what other carriers do, and recruiting Alzheimer's prevention trials.",
+      "version": "1.0.0",
+      "category": "health",
+      "homepage": "https://apoe4.com/ai",
+      "keywords": ["apoe4", "alzheimers", "brain-health", "biomarkers", "clinical-trials", "health"]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.The-Phoenix-Community/ask-phoenix-apoe4",
+  "title": "Ask Phoenix APOE4",
+  "description": "APOE4 answers: APOE4-specific lab targets, graded evidence, carrier community data and trials.",
+  "version": "0.2.0",
+  "websiteUrl": "https://apoe4.com/ai",
+  "repository": {
+    "url": "https://github.com/The-Phoenix-Community/ask-phoenix-apoe4",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://thephoenix.community/phoenix-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://thephoenix.community/mcp"
+    }
+  ]
+}

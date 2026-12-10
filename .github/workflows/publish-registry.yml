@@ -1,0 +1,49 @@
+name: Publish to the MCP Registry
+
+on:
+  push:
+    branches: [main]
+    paths: [server.json]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate server.json against the registry schema
+        run: |
+          python3 -m pip install --quiet jsonschema
+          SCHEMA_URL=$(python3 -c "import json;print(json.load(open('server.json'))['\$schema'])")
+          curl -sSfL "$SCHEMA_URL" -o schema.json
+          python3 - <<'PY'
+          import json, jsonschema
+          schema = json.load(open('schema.json'))
+          data = json.load(open('server.json'))
+          jsonschema.Draft7Validator(schema, format_checker=jsonschema.FormatChecker()).validate(data)
+          print('server.json is valid')
+          PY
+
+      - name: Check the remote answers MCP initialize
+        run: |
+          URL=$(python3 -c "import json;print(json.load(open('server.json'))['remotes'][0]['url'])")
+          curl -sSf -X POST "$URL" -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \
+            -d '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"registry-publish-check","version":"1"}}}' \
+            | grep -q '"serverInfo"'
+          echo "remote OK: $URL"
+
+      - name: Install mcp-publisher
+        run: |
+          curl -sSfL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+          ./mcp-publisher --help > /dev/null
+
+      - name: Log in with GitHub OIDC
+        run: ./mcp-publisher login github-oidc
+
+      - name: Publish
+        run: ./mcp-publisher publish

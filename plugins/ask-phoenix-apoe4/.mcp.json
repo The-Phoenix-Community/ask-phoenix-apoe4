@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "phoenix-apoe4": {
+      "type": "http",
+      "url": "https://thephoenix.community/mcp"
+    }
+  }
+}

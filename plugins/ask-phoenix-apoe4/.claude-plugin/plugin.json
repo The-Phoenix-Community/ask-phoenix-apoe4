@@ -8,7 +8,16 @@
     "url": "https://apoe4.com"
   },
   "homepage": "https://apoe4.com/ai",
+  "privacyPolicyUrl": "https://apoe4.com/privacy-policy#ai-assistants",
   "repository": "https://github.com/The-Phoenix-Community/ask-phoenix-apoe4",
   "license": "MIT",
-  "keywords": ["apoe4", "alzheimers", "brain-health", "biomarkers", "clinical-trials", "health"]
+  "keywords": [
+    "apoe4",
+    "alzheimers",
+    "brain-health",
+    "biomarkers",
+    "clinical-trials",
+    "health"
+  ],
+  "icon": ".claude-plugin/icon.png"
 }

@@ -1,5 +1,6 @@
 {
   "name": "ask-phoenix-apoe4",
+  "displayName": "Ask Phoenix APOE4",
   "description": "Ask Phoenix APOE4 for Claude: APOE4-specific biomarker targets, evidence graded A to D, what other carriers do, and recruiting Alzheimer's prevention trials, plus a skill for answering APOE4 questions well.",
   "version": "1.0.0",
   "author": {
@@ -9,6 +10,9 @@
   },
   "homepage": "https://apoe4.com/ai",
   "privacyPolicyUrl": "https://apoe4.com/privacy-policy#ai-assistants",
+  "termsOfServiceUrl": "https://apoe4.com/terms",
+  "supportUrl": "mailto:kevin@apoe4.com",
+  "documentationUrl": "https://apoe4.com/ai",
   "repository": "https://github.com/The-Phoenix-Community/ask-phoenix-apoe4",
   "license": "MIT",
   "keywords": [

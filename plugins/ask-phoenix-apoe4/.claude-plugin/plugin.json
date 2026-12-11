@@ -1,7 +1,7 @@
 {
   "name": "ask-phoenix-apoe4",
-  "displayName": "Ask Phoenix APOE4",
-  "description": "Ask Phoenix APOE4 for Claude: APOE4-specific biomarker targets, evidence graded A to D, what other carriers do, and recruiting Alzheimer's prevention trials, plus a skill for answering APOE4 questions well.",
+  "displayName": "Ask Phoenix APOE4.com",
+  "description": "Ask Phoenix APOE4.com for Claude: APOE4-specific biomarker targets, evidence graded A to D, what other carriers do, and recruiting Alzheimer's prevention trials, plus a skill for answering APOE4 questions well.",
   "version": "1.0.0",
   "author": {
     "name": "The Phoenix Community",

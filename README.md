@@ -1,10 +1,10 @@
-# Ask Phoenix APOE4
+# Ask Phoenix APOE4.com
 
 <img src="icon.png" alt="Phoenix" width="96" align="right">
 
 **The APOE4 specialist your AI assistant can call.**
 
-Ask Phoenix APOE4 is the official MCP server of [Phoenix](https://apoe4.com), the APOE4 community and app built by a carrier for carriers. It gives Claude, ChatGPT, Grok, Gemini, Perplexity and any other MCP client what general assistants are missing for people who carry APOE4, the biggest genetic risk factor for Alzheimer's:
+Ask Phoenix APOE4.com is the official MCP server of [Phoenix](https://apoe4.com), the APOE4 community and app built by a carrier for carriers. It gives Claude, ChatGPT, Grok, Gemini, Perplexity and any other MCP client what general assistants are missing for people who carry APOE4, the biggest genetic risk factor for Alzheimer's:
 
 - **APOE4-specific biomarker targets**, often stricter than a standard lab's "normal", and a lab check with unit conversion (mmol/L, g/L, nmol/L).
 - **Evidence graded A to D** for supplements, foods, habits and medications, with sources.
